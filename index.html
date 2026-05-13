@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Social Padel</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  style.css
+</head>
+<body>
+
+<header>
+  <h1>🎾 Social Padel</h1>
+</header>
+
+<main>
+  <section id="menu">
+    <button onclick="setMode('americana')">Americana</button>
+    <button onclick="setMode('parejas')">Americana por parejas</button>
+    <button onclick="setMode('flexible')">Americana flexible</button>
+    <button onclick="setMode('rey')">Rey de la pista</button>
+  </section>
+
+  <section id="game" class="hidden">
+    <h2 id="modeTitle"></h2>
+
+    <input id="nameInput" placeholder="Nombre jugador o pareja">
+    <button onclick="addPlayer()">➕ Añadir</button>
+
+    <ul id="players"></ul>
+
+    <button onclick="showWinner()">🏆 Ver ganador</button>
+    <p id="winner"></p>
+
+    <button onclick="resetGame()">🔄 Reiniciar</button>
+  </section>
+</main>
+
+app.jsscript>
+</body>
+</html>
+Baja y pulsa Commit new file ✅
